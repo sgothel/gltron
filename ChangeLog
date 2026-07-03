@@ -1,3 +1,11 @@
+0.720 to 0.72-beta-0001
+
+- Fix disabling camera movement for the player in-game.
+- Lock mouse camera movement in-game by default.
+- Ignore generated clang, compile_commands.json, log and temporary files.
+- Bump version to 0.72-beta-0001.
+- Fix the macOS Xcode build.
+
 0.720
 
 - Migrated svn-repo <https://svn.code.sf.net/p/gltron/code>
